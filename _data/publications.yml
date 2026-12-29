@@ -1,7 +1,7 @@
 main:
 
   - title: "Final-Layer Jumps in Transformer-LMs: Causes, a Remedy and Interpretability Effects"
-    authors: <strong>Keigo Shibata<sup>1</sup></strong>, Sosuke Kobayashi<sup>2</sup>, Sho Takase<sup>1</sup>, Kazuki Yano<sup>1</sup>, Seng Pei Liew<sup>3</sup>, Jun Suzuki<sup>1</sup>
+    authors: <strong>Keigo Shibata</strong>, Sosuke Kobayashi, Sho Takase, Kazuki Yano, Seng Pei Liew, Jun Suzuki
     conference_short: ICLR
     conference: International Conference on Learning Representations <strong>(ICLR)</strong>, 2027.
     pdf: https://openreview.net/forum?id=Ey62HqacSn

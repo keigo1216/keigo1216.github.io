@@ -50,6 +50,17 @@ blockquote {
 .publications {
   margin-top: 2rem;
 
+  &.domestic-presentations ol.bibliography li {
+    min-height: 0;
+    margin-bottom: 0.75rem;
+
+    .title {
+      font-size: 0.9rem;
+      white-space: nowrap;
+      overflow-x: auto;
+    }
+  }
+
   h1 {
     color: var(--global-theme-color);
     font-size: 2rem;

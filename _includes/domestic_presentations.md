@@ -1,6 +1,6 @@
 <h2 id="domestic-presentations" class="publications-heading">Domestic Conference Presentations</h2>
 
-<div class="publications">
+<div class="publications domestic-presentations">
 <ol class="bibliography">
 {% for item in site.data.domestic_presentations.main %}
 <li>
@@ -13,7 +13,6 @@
     </div>
   </div>
 </li>
-<br>
 {% endfor %}
 </ol>
 </div>
