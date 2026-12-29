@@ -27,7 +27,7 @@
 |   └── publications.yml                      # 论文列表的 YAML 数据文件
 ├── _includes
 |   ├── publications.md                       # 论文列表的 Markdown 文件
-|   └── service.md                            # 学术服务的 Markdown 文件
+|   └── internships.md                        # 实习经历的 Markdown 文件
 ├── _layouts
 |   └── homepage.html                         # 主页的 HTML 模板
 ├── _sass
@@ -160,7 +160,7 @@ font: "Serif" # 或 "Sans Serif"
 
 ### 编辑被引入的文件
 
-`index.md` 中引入了两个 Markdown 文件：`_includes/publications.md` 和 `_includes/service.md`。这两个文件同样支持 **Markdown** 和 **HTML** 语法。如果不想引入这两个文件，可以删除 `index.md` 中的以下几行：
+`index.md` 中引入了两个 Markdown 文件：`_includes/publications.md` 和 `_includes/internships.md`。这两个文件同样支持 **Markdown** 和 **HTML** 语法。如果不想引入这两个文件，可以删除 `index.md` 中的以下几行：
 https://github.com/yaoyao-liu/minimal-light/blob/b38070cd0b6bce45d8a885f3828549af8f82b7cb/index.md?plain=1#L21-L23
 
 如果想在不改变格式的前提下编辑论文列表，可以编辑 `_data/publications.yml`：

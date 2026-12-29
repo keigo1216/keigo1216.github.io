@@ -4,20 +4,18 @@ layout: homepage
 
 ## About Me
 
-I am a Ph.D. student at ...
+I am a master's student at the Graduate School of Information Sciences, Tohoku University. I am a member of the Suzuki–Akama Laboratory, advised by Prof. Jun Suzuki.
 
 ## Research Interests
 
-- **Computer Vision:** image recognition, image generation, video captioning
-- **Machine Learning:** meta-learning, incremental learning, transfer learning
+- **LLM Training:** pre-train, sft
+- **Information Geometry:** geometory of latent space
 
 ## News
 
-- **[Feb. 2020]** Our paper about incremental learning is accepted to CVPR 2020.
-- **[Feb. 2020]** We will host the ACM Multimedia Asia 2020 conference in Singapore!
-- **[Sept. 2019]** Our paper about few-shot learning is accepted to NeurIPS 2019.
-- **[Mar. 2019]** Our paper about few-shot learning is accepted to CVPR 2019.
+- **[Dec. 2026]** Our paper is accepted to ICLR 2027.
+- **[Jan. 2020]** Our paper is accepted to EACL 2026 Findings.
 
 {% include_relative _includes/publications.md %}
 
-{% include_relative _includes/service.md %}
+{% include_relative _includes/internships.md %}

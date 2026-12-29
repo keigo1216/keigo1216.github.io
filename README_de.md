@@ -29,7 +29,7 @@
 |   └── publications.yml                      # die YAML-Datei für die Publikationen
 ├── _includes
 |   ├── publications.md                       # die Markdown-Datei für die Publikationen
-|   └── service.md                            # die Markdown-Datei für die akademischen Tätigkeiten
+|   └── internships.md                        # die Markdown-Datei für Praktikumserfahrungen
 ├── _layouts
 |   └── homepage.html                         # die HTML-Vorlage der Homepage
 ├── _sass
@@ -162,7 +162,7 @@ Erstellen Sie `index.md` und fügen Sie Ihre persönlichen Informationen hinzu. 
 
 ### Eingebundene Dateien bearbeiten
 
-In `index.md` werden zwei Markdown-Dateien eingebunden: `_includes/publications.md` und `_includes/service.md`. Auch diese beiden Dateien unterstützen **Markdown**- und **HTML**-Syntax. Wenn Sie diese beiden Dateien nicht einbinden möchten, können Sie die folgenden Zeilen in `index.md` entfernen:
+In `index.md` werden zwei Markdown-Dateien eingebunden: `_includes/publications.md` und `_includes/internships.md`. Auch diese beiden Dateien unterstützen **Markdown**- und **HTML**-Syntax. Wenn Sie diese beiden Dateien nicht einbinden möchten, können Sie die folgenden Zeilen in `index.md` entfernen:
 https://github.com/yaoyao-liu/minimal-light/blob/b38070cd0b6bce45d8a885f3828549af8f82b7cb/index.md?plain=1#L21-L23
 
 Wenn Sie die Publikationsliste bearbeiten möchten, ohne das Format zu ändern, können Sie `_data/publications.yml` bearbeiten:

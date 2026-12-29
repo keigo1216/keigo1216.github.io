@@ -29,7 +29,7 @@
 |   └── publications.yml                      # 論文列表的 YAML 資料檔
 ├── _includes
 |   ├── publications.md                       # 論文列表的 Markdown 檔案
-|   └── service.md                            # 學術服務的 Markdown 檔案
+|   └── internships.md                        # 實習經歷的 Markdown 檔案
 ├── _layouts
 |   └── homepage.html                         # 首頁的 HTML 範本
 ├── _sass
@@ -162,7 +162,7 @@ font: "Serif" # 或 "Sans Serif"
 
 ### 編輯被引入的檔案
 
-`index.md` 中引入了兩個 Markdown 檔案：`_includes/publications.md` 和 `_includes/service.md`。這兩個檔案同樣支援 **Markdown** 和 **HTML** 語法。如果不想引入這兩個檔案，可以刪除 `index.md` 中的以下幾行：
+`index.md` 中引入了兩個 Markdown 檔案：`_includes/publications.md` 和 `_includes/internships.md`。這兩個檔案同樣支援 **Markdown** 和 **HTML** 語法。如果不想引入這兩個檔案，可以刪除 `index.md` 中的以下幾行：
 https://github.com/yaoyao-liu/minimal-light/blob/b38070cd0b6bce45d8a885f3828549af8f82b7cb/index.md?plain=1#L21-L23
 
 如果想在不改變格式的前提下編輯論文列表，可以編輯 `_data/publications.yml`：
