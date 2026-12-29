@@ -18,4 +18,6 @@ I am a master's student at the Graduate School of Information Sciences, Tohoku U
 
 {% include_relative _includes/publications.md %}
 
+{% include_relative _includes/domestic_presentations.md %}
+
 {% include_relative _includes/internships.md %}

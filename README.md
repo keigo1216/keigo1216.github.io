@@ -25,8 +25,10 @@
 .
 ├── _data
 |   └── publications.yml                      # the YAML file for publications
+|   └── domestic_presentations.yml            # the YAML file for domestic conference presentations
 ├── _includes
 |   ├── publications.md                       # the Markdown file for publications
+|   ├── domestic_presentations.md             # the list of non-refereed domestic presentations
 |   └── internships.md                        # the Markdown file for internship experience
 ├── _layouts
 |   └── homepage.html                         # the HTML template for the homepage
@@ -160,7 +162,7 @@ Create `index.md` and add your personal information. It supports **Markdown** an
 
 ### Edit included files
 
-Two Markdown files are included in `index.md`: `_includes/publications.md` and `_includes/internships.md`. These two files also support **Markdown** and **HTML** syntax. If you don't want to include these two files, you may remove the following lines in `index.md`:
+Three Markdown files are included in `index.md`: `_includes/publications.md`, `_includes/domestic_presentations.md`, and `_includes/internships.md`. These files also support **Markdown** and **HTML** syntax. If you don't want to include these files, you may remove the corresponding lines in `index.md`:
 https://github.com/yaoyao-liu/minimal-light/blob/b38070cd0b6bce45d8a885f3828549af8f82b7cb/index.md?plain=1#L21-L23
 
 If you want to edit the publication list without changing the format, you may edit `_data/publications.yml`:
