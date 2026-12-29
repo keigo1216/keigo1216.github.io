@@ -1,21 +1,24 @@
 main:
 
-  - title: Continual Learning for Abdominal Multi-Organ and Tumor Segmentation
-    authors: Yixiao Zhang, Xinyi Li, Huimiao Chen, Alan Yuille, <strong>Yaoyao Liu*</strong>, Zongwei Zhou* (*Corresponding authors)
-    conference_short: MICCAI
-    conference: International Conference on Medical Image Computing and Computer-Assisted Intervention <strong>(MICCAI)</strong>, 2023.
-    pdf: https://arxiv.org/pdf/2306.00988.pdf
-    code: https://github.com/MrGiovanni/ContinualLearning
-    bibtex: https://bib.yliu.me/MICCAI23.txt
-    image: ./assets/img/teaser_example_2.webp
-    notes: Early Accept
+  - title: "Final-Layer Jumps in Transformer-LMs: Causes, a Remedy and Interpretability Effects"
+    authors: <strong>Keigo Shibata<sup>1</sup></strong>, Sosuke Kobayashi<sup>2</sup>, Sho Takase<sup>1</sup>, Kazuki Yano<sup>1</sup>, Seng Pei Liew<sup>3</sup>, Jun Suzuki<sup>1</sup>
+    conference_short: ICLR
+    conference: International Conference on Learning Representations <strong>(ICLR)</strong>, 2027.
+    page: https://openreview.net/forum?id=Ey62HqacSn
+    notes: Accepted
+    image: ./assets/img/iclr2027.webp
 
-  - title: "Mnemonics Training: Multi-Class Incremental Learning without Forgetting"
-    authors: <strong>Yaoyao Liu</strong>, Yuting Su, An-An Liu, Bernt Schiele, Qianru Sun
-    conference_short: CVPR
-    conference: IEEE/CVF Conference on Computer Vision and Pattern Recognition <strong>(CVPR)</strong>, 2020.
-    pdf: https://arxiv.org/pdf/2002.10211.pdf
-    code: https://github.com/yaoyao-liu/class-incremental-learning/tree/main/mnemonics-training
-    page: https://class-il.mpi-inf.mpg.de/mnemonics/
-    notes: Oral Presentation
-    image: ./assets/img/teaser_example.webp
+  - title: Suppressing Final Layer Hidden State Jumps in Transformer Pretraining
+    authors: <strong>Keigo Shibata</strong>, Kazuki Yano, Ryosuke Takahashi, Jaesung Lee, Wataru Ikeda, Jun Suzuki
+    conference_short: EACL
+    conference: Findings of the Association for Computational Linguistics <strong>(EACL)</strong>, 2026.
+    page: https://aclanthology.org/2026.findings-eacl.64/
+    pdf: https://aclanthology.org/2026.findings-eacl.64.pdf
+    image: ./assets/img/eacl26.webp
+
+  - title: Layerwise Importance Analysis of Feed-Forward Networks in Transformer-based Language Models
+    authors: Wataru Ikeda, Kazuki Yano, Ryosuke Takahashi, Jaesung Lee, <strong>Keigo Shibata</strong>, Jun Suzuki
+    conference_short: COLM
+    conference: Second Conference on Language Modeling <strong>(COLM)</strong>, 2025.
+    page: https://openreview.net/forum?id=oP3b5YBFoP
+    image: ./assets/img/colm25.webp
