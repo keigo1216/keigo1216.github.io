@@ -560,6 +560,14 @@ header ul {
   }
 }
 
+.hobby-video {
+  display: block;
+  width: min(100%, 360px);
+  height: auto;
+  margin-top: 1rem;
+  border-radius: 0.5rem;
+}
+
 @media print {
   body {
     padding: 0.4in;
