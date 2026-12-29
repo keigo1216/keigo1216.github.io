@@ -1,4 +1,4 @@
-<h2 id="domestic-presentations" class="publications-heading">査読なし国内会議</h2>
+<h2 id="domestic-presentations" class="publications-heading">Domestic Conference Presentations</h2>
 
 <div class="publications">
 <ol class="bibliography">
