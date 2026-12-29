@@ -1,23 +1,23 @@
 # Basic Information
-title: Your Name
-position: Ph.D. Student
-affiliation: Your Affiliation
-affiliation_link: https://www.example.edu/
-email: yourname (at) example.edu
+title: Keigo Shibata
+position: M.S Student
+affiliation: FailLab, Tohoku University
+affiliation_link: https://www.fai.cds.tohoku.ac.jp/
+email: shibata.keigo.p1 (at) dc.tohoku.ac.jp
 
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
-keywords: minimal light
-description: The Minimal Light is a simple and elegant Jekyll theme for an academic personal homepage.
-canonical: https://minimal-light-theme.yliu.me/
+keywords: Keigo Shibata, 柴田圭悟, Tohoku University, NLP, LLM, Machine Learning, Interpretability
+description: Keigo Shibata is a master's student at Tohoku University. His research focuses on large language models, pretraining, and interpretability.
+canonical: https://keigo1216.github.io/
 
 # Links
 # If you don't need one of them, you may delete the corresponding line.
 google_scholar: https://scholar.google.com/
-cv_link: assets/files/curriculum_vitae.pdf
-github_link: https://github.com/
-linkedin: https://www.linkedin.com/
-twitter: https://twitter.com/
+cv_link: assets/files/CV.pdf
+github_link: https://github.com/keigo1216
+linkedin: https://www.linkedin.com/in/keigo-shibata-37098a3ba/
+twitter: https://x.com/butternese
 
 # Images (e.g., your profile picture and your website's favicon)
 # "favicon" and "favicon_dark" are used for the light and dark modes, respectively.
