@@ -568,6 +568,15 @@ header ul {
   border-radius: 0.5rem;
 }
 
+.collapsible-section > summary,
+.hobby-video-details > summary {
+  cursor: pointer;
+}
+
+.collapsible-section > summary.publications-heading {
+  margin-bottom: 1rem;
+}
+
 @media print {
   body {
     padding: 0.4in;

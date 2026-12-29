@@ -1,4 +1,5 @@
-<h2 id="domestic-presentations" class="publications-heading">Domestic Conference Presentations</h2>
+<details class="collapsible-section">
+<summary id="domestic-presentations" class="publications-heading">Domestic Conference Presentations</summary>
 
 <div class="publications domestic-presentations">
 <ol class="bibliography">
@@ -16,3 +17,4 @@
 {% endfor %}
 </ol>
 </div>
+</details>
