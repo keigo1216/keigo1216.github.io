@@ -4,7 +4,7 @@ main:
     authors: <strong>Keigo Shibata<sup>1</sup></strong>, Sosuke Kobayashi<sup>2</sup>, Sho Takase<sup>1</sup>, Kazuki Yano<sup>1</sup>, Seng Pei Liew<sup>3</sup>, Jun Suzuki<sup>1</sup>
     conference_short: ICLR
     conference: International Conference on Learning Representations <strong>(ICLR)</strong>, 2027.
-    page: https://openreview.net/forum?id=Ey62HqacSn
+    pdf: https://openreview.net/forum?id=Ey62HqacSn
     notes: Accepted
     image: ./assets/img/iclr2027.webp
 
@@ -12,13 +12,12 @@ main:
     authors: <strong>Keigo Shibata</strong>, Kazuki Yano, Ryosuke Takahashi, Jaesung Lee, Wataru Ikeda, Jun Suzuki
     conference_short: EACL
     conference: Findings of the Association for Computational Linguistics <strong>(EACL)</strong>, 2026.
-    page: https://aclanthology.org/2026.findings-eacl.64/
-    pdf: https://aclanthology.org/2026.findings-eacl.64.pdf
+    pdf: https://aclanthology.org/2026.findings-eacl.64/
     image: ./assets/img/eacl26.webp
 
   - title: Layerwise Importance Analysis of Feed-Forward Networks in Transformer-based Language Models
     authors: Wataru Ikeda, Kazuki Yano, Ryosuke Takahashi, Jaesung Lee, <strong>Keigo Shibata</strong>, Jun Suzuki
     conference_short: COLM
     conference: Second Conference on Language Modeling <strong>(COLM)</strong>, 2025.
-    page: https://openreview.net/forum?id=oP3b5YBFoP
+    pdf: https://openreview.net/forum?id=oP3b5YBFoP
     image: ./assets/img/colm25.webp
